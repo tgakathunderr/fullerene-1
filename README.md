@@ -102,8 +102,8 @@ error is ever carried back through a forward weight, and a test holds that line 
 ## Try it on a real Windows program
 
 ```powershell
-git clone https://github.com/tgakathunderr/fullerene
-cd fullerene
+git clone https://github.com/tgakathunderr/fullerene-1
+cd fullerene-1
 pip install -e ".[windows]"
 curl.exe -L --create-dirs -o weights/fullerene-1.npz https://huggingface.co/UnikAILab/fullerene-1/resolve/main/weights/fullerene-1.npz
 fullerene use --window "Fullerene practice" 'Enter the username "ada" and press Submit.'

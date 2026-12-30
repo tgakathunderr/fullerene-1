@@ -16,7 +16,7 @@ weighs everything it could click or type, does the best one, and looks again.
 - **It goes on learning.** Given new tasks, it picks them up and keeps nearly all of what it knew.
 
 It is built from BIB-3's parts, by [UnikAI Lab](https://www.unikai.in). The source is on
-[GitHub](https://github.com/tgakathunderr/fullerene), and this page holds the same code with the trained model.
+[GitHub](https://github.com/tgakathunderr/fullerene-1), and this page holds the same code with the trained model.
 
 > **Research model.** It learned on small practice web pages. It is **not** a language model and cannot follow
 > open requests such as "sort out my inbox". On a real form it makes mistakes: check before anything is sent.
