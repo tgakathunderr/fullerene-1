@@ -136,4 +136,8 @@ python -m pytest                                              # the tests
 ## Thanks
 
 The practice pages are [MiniWoB++](https://github.com/Farama-Foundation/miniwob-plusplus) (Shi et al.
-2017, Liu et al. 2018). Apache 2.0, UnikAI.
+2017, Liu et al. 2018).
+
+## Licence
+
+Copyright 2026 UnikAI Lab. Apache-2.0, see [LICENSE](LICENSE) and [NOTICE](NOTICE).

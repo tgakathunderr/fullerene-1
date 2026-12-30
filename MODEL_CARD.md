@@ -121,5 +121,5 @@ short, exactly worded jobs on simple forms, with somebody watching.
 
 ## Licence
 
-Apache-2.0, see [LICENSE](LICENSE) and [NOTICE](NOTICE). The practice pages are MiniWoB++ (Shi et al. 2017,
+Copyright 2026 UnikAI Lab. Apache-2.0, see [LICENSE](LICENSE) and [NOTICE](NOTICE). The practice pages are MiniWoB++ (Shi et al. 2017,
 Liu et al. 2018) and are not included.
