@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fullerene"
+version = "1.0.0"
+description = "Fullerene 1: a small model that uses a computer, built on the BIB-3 brain architecture, with no backpropagation"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "UnikAI Lab" }]
+dependencies = ["numpy>=2.0"]  # the brain itself needs nothing else
+
+[project.optional-dependencies]
+web = ["playwright>=1.45"]
+windows = ["uiautomation>=2.0; sys_platform == 'win32'"]
+school = ["playwright>=1.45", "miniwob>=1.0"]
+dev = ["pytest>=8"]
+
+[project.scripts]
+fullerene = "fullerene.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["fullerene*"]
+
+[tool.setuptools.package-data]
+"fullerene.bodies" = ["*.js"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--basetemp=.pytest_tmp -p no:cacheprovider"
+pythonpath = ["."]
+markers = ["browser: opens a real browser (seconds each); deselect with -m 'not browser'"]

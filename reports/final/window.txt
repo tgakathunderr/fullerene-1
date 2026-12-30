@@ -1,0 +1,42 @@
+== seed 0
+RIGHT Enter the username "ada" and press Submit. | type “ada” into “Username” 0.70 ; type “City” into “City” 0.51 ; click “Submit” 0.74 
+WRONG Type "Oslo" into the City box and press Submit. | type “box” into “City” 0.75 ; type “Oslo” into “Username” 0.30 ; type “press” into “City” 0.83 ; type “box” into “City” 0.85 ; type “press” into “City” 0.70 ; type “box” into “City” 0.84 ; type “press” into “City” 0.66 ; type “box” into “City” 0.84 ; type “press” into “City” 0.61 ; type “box” into “ | logged []
+RIGHT Enter the username "grace" and the city "Lima" and press Submit. | type “grace” into “Username” 0.70 ; type “Lima” into “City” 0.86 ; type “Lima” into “City” 0.83 ; type “Lima” into “City” 0.79 ; type “Lima” into “City” 0.74 ; click “Submit” 0.72 
+RIGHT Select Newsletter and click Submit. | click “Newsletter” 0.63 ; type “Submit” into “Username” -0.66 ; click “Submit” -0.18 
+WRONG Select Dark mode and click Submit. | click “Dark mode” -0.46 ; type “click” into “Username” -0.65 ; type “click” into “Username” -0.44 ; type “click” into “Username” -0.39 ; type “click” into “Username” -0.35 ; type “Submit” into “Username” -0.29 ; type “Submit” into “Username” -0.48 ; type “Submit” into “Username” -0.47 ; type “Submit | logged []
+WRONG Select Newsletter, Dark mode and click Submit. | click “Newsletter” -0.03 ; click “Dark mode” -0.38 ; type “click” into “Username” -0.60 ; type “Submit” into “Username” -0.39 ; type “Submit” into “Username” -0.52 ; type “Submit” into “Username” -0.48 ; type “Submit” into “Username” -0.43 ; type “Submit” into “Username” -0.41 ; type “Submit” into “ | logged []
+RIGHT Select Large and click Submit. | click “Large” 0.52 ; type “click” into “Username” -0.28 ; type “Submit” into “Username” -0.23 ; type “click” into “City” -0.36 ; click “Submit” 0.26 
+RIGHT Click on the "Cancel" button. | click “Cancel” 1.03 
+RIGHT Click the "Submit" button. | click “Submit” 0.96 
+WRONG Enter the city "Pune", select Small and press Submit. | type “Pune” into “City” 0.58 ; type “Pune” into “City” 0.72 ; type “Pune” into “City” 0.70 ; type “Pune” into “City” 0.68 ; type “Pune” into “City” 0.63 ; type “Pune” into “City” 0.60 ; type “Pune” into “City” 0.56 ; type “Pune” into “City” 0.52 ; type “Pune” into “City” 0.47 ; type “Pune” into “Cit | logged []
+WRONG Enter the username "linus", select Dark mode and press Submit. | type “linus” into “Username” 0.68 ; click “Dark mode” 0.72 ; type “linus” into “Username” 0.13 ; type “linus” into “Username” 0.00 ; type “linus” into “Username” -0.03 ; type “linus” into “Username” -0.06 ; type “linus” into “Username” -0.10 ; type “linus” into “Username” -0.14 ; type “linus” into “ | logged []
+RIGHT Enter the username "mo" and press Cancel. | type “mo” into “Username” 0.72 ; type “City” into “City” 0.30 ; click “Cancel” 0.73 
+7 of 12
+== seed 1
+RIGHT Enter the username "ada" and press Submit. | type “ada” into “Username” 0.60 ; click “Submit” 0.61 
+WRONG Type "Oslo" into the City box and press Submit. | type “box” into “City” 0.75 ; type “Oslo” into “Username” 0.30 ; type “box” into “City” 0.87 ; type “press” into “City” 0.71 ; type “box” into “City” 0.91 ; type “press” into “City” 0.51 ; type “box” into “City” 0.90 ; type “press” into “City” 0.23 ; type “box” into “City” 0.82 ; type “box” into “Ci | logged []
+RIGHT Enter the username "grace" and the city "Lima" and press Submit. | type “grace” into “Username” 0.55 ; type “Lima” into “City” 0.70 ; click “Submit” 0.97 
+RIGHT Select Newsletter and click Submit. | click “Newsletter” 0.16 ; click “Submit” 0.02 
+RIGHT Select Dark mode and click Submit. | click “Dark mode” 0.05 ; click “Submit” -0.20 
+RIGHT Select Newsletter, Dark mode and click Submit. | click “Newsletter” -0.01 ; click “Dark mode” 0.75 ; click “Submit” 0.24 
+RIGHT Select Large and click Submit. | click “Large” 0.27 ; click “Submit” -0.70 
+RIGHT Click on the "Cancel" button. | click “Cancel” 0.81 
+RIGHT Click the "Submit" button. | click “Submit” 0.98 
+WRONG Enter the city "Pune", select Small and press Submit. | type “Pune” into “City” 0.53 ; type “Pune” into “City” 0.68 ; type “Pune” into “City” 0.63 ; type “Pune” into “City” 0.56 ; type “Pune” into “City” 0.44 ; type “Pune” into “City” 0.36 ; type “Pune” into “City” 0.26 ; type “Pune” into “City” 0.15 ; type “Pune” into “City” 0.06 ; type “Pune” into “Cit | logged []
+WRONG Enter the username "linus", select Dark mode and press Submit. | type “linus” into “Username” 0.53 ; type “linus” into “Username” 0.43 ; type “linus” into “Username” 0.32 ; type “linus” into “Username” 0.19 ; type “linus” into “Username” 0.06 ; type “linus” into “Username” -0.02 ; type “linus” into “Username” -0.13 ; type “linus” into “Username” -0.23 ; type “lin | logged []
+WRONG Enter the username "mo" and press Cancel. | type “mo” into “Username” 0.58 ; type “mo” into “Username” 0.22 ; type “mo” into “Username” 0.14 ; type “mo” into “Username” 0.06 ; type “mo” into “Username” -0.01 ; type “mo” into “Username” -0.06 ; type “mo” into “Username” -0.13 ; type “mo” into “Username” -0.18 ; type “mo” into “Username” -0.23  | logged []
+8 of 12
+== seed 2
+RIGHT Enter the username "ada" and press Submit. | type “ada” into “Username” 0.59 ; click “Submit” -0.03 
+WRONG Type "Oslo" into the City box and press Submit. | type “into” into “City” 0.75 ; type “box” into “City” 0.77 ; type “Oslo” into “City” 0.19 ; type “box” into “City” 0.79 ; click “Submit” 0.06 | logged ['Submit user= city=box news=False dark=False small=False large=False']
+WRONG Enter the username "grace" and the city "Lima" and press Submit. | type “grace” into “Username” 0.37 ; type “Lima” into “City” 0.63 ; click “Cancel” 0.72 ; click “Submit” 0.60 | logged ['Cancel user=grace city=Lima news=False dark=False small=False large=False', 'Submit user=grace city=Lima news=False dark=False small=False large=False']
+RIGHT Select Newsletter and click Submit. | click “Newsletter” 0.44 ; click “Submit” 0.36 
+RIGHT Select Dark mode and click Submit. | click “Dark mode” 0.19 ; click “Submit” -0.07 
+RIGHT Select Newsletter, Dark mode and click Submit. | click “Newsletter” 0.26 ; click “Dark mode” 0.26 ; click “Submit” 0.15 
+RIGHT Select Large and click Submit. | click “Large” 0.68 ; click “Submit” 0.36 
+RIGHT Click on the "Cancel" button. | click “Cancel” 0.70 
+RIGHT Click the "Submit" button. | click “Submit” 0.81 
+RIGHT Enter the city "Pune", select Small and press Submit. | type “Pune” into “City” 0.51 ; click “Small” 0.78 ; click “Submit” 0.08 
+RIGHT Enter the username "linus", select Dark mode and press Submit. | type “linus” into “Username” 0.58 ; click “Dark mode” 0.66 ; click “Submit” -0.31 
+RIGHT Enter the username "mo" and press Cancel. | type “mo” into “Username” 0.53 ; click “Cancel” 0.42 
+10 of 12
